@@ -8,9 +8,9 @@ unified-delay: true
 tcp-concurrent: false
 external-controller: 127.0.0.1:9090
 proxies:
-- name: 210.4M | 🇯🇵 日本 | 185.200.64.148:443
+- name: 321.5M | 🇰🇷 韩国 | 47.80.22.182:443
   type: vless
-  server: 185.200.64.148
+  server: 47.80.22.182
   port: 443
   uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
   udp: true
@@ -23,142 +23,7 @@ proxies:
     path: /?ed=2048
     headers:
       Host: edt2.814600117.ccwu.cc
-- name: 211.2M | 🇯🇵 日本 | 91.200.243.137:443
-  type: vless
-  server: 91.200.243.137
-  port: 443
-  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  servername: edt2.814600117.ccwu.cc
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: edt2.814600117.ccwu.cc
-- name: 133.9M | 🇰🇷 韩国 | 140.245.65.225:443
-  type: vless
-  server: 140.245.65.225
-  port: 443
-  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  servername: edt2.814600117.ccwu.cc
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: edt2.814600117.ccwu.cc
-- name: 108.2M | 🇯🇵 日本 | 34.104.212.226:443
-  type: vless
-  server: 34.104.212.226
-  port: 443
-  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  servername: edt2.814600117.ccwu.cc
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: edt2.814600117.ccwu.cc
-- name: 124.2M | 🇰🇷 韩国 | 168.107.8.118:443
-  type: vless
-  server: 168.107.8.118
-  port: 443
-  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  servername: edt2.814600117.ccwu.cc
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: edt2.814600117.ccwu.cc
-- name: 84.9M | 🇰🇷 韩国 | 141.164.34.193:443
-  type: vless
-  server: 141.164.34.193
-  port: 443
-  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  servername: edt2.814600117.ccwu.cc
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: edt2.814600117.ccwu.cc
-- name: 75.0M | 🇺🇸 美国 | 23.252.104.58:443
-  type: vless
-  server: 23.252.104.58
-  port: 443
-  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  servername: edt2.814600117.ccwu.cc
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: edt2.814600117.ccwu.cc
-- name: 127.2M | 🇨🇦 加拿大 | 172.93.167.45:443
-  type: vless
-  server: 172.93.167.45
-  port: 443
-  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  servername: edt2.814600117.ccwu.cc
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: edt2.814600117.ccwu.cc
-- name: 58.3M | 🇺🇸 美国 | 67.160.245.225:443
-  type: vless
-  server: 67.160.245.225
-  port: 443
-  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  servername: edt2.814600117.ccwu.cc
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: edt2.814600117.ccwu.cc
-- name: 50.7M | 🇺🇸 美国 | 173.249.207.140:443
-  type: vless
-  server: 173.249.207.140
-  port: 443
-  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  servername: edt2.814600117.ccwu.cc
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: edt2.814600117.ccwu.cc
-- name: 57.5M | 🇹🇼 台湾 | 35.189.187.249:443
+- name: 317.1M | 🇹🇼 台湾 | 35.189.187.249:443
   type: vless
   server: 35.189.187.249
   port: 443
@@ -173,9 +38,189 @@ proxies:
     path: /?ed=2048
     headers:
       Host: edt2.814600117.ccwu.cc
-- name: 32.6M | 🇨🇦 加拿大 | 45.133.16.41:443
+- name: 255.6M | 🇯🇵 日本 | 91.200.243.137:443
   type: vless
-  server: 45.133.16.41
+  server: 91.200.243.137
+  port: 443
+  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  servername: edt2.814600117.ccwu.cc
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: edt2.814600117.ccwu.cc
+- name: 230.7M | 🇯🇵 日本 | 45.95.212.146:443
+  type: vless
+  server: 45.95.212.146
+  port: 443
+  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  servername: edt2.814600117.ccwu.cc
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: edt2.814600117.ccwu.cc
+- name: 263.1M | 🇯🇵 日本 | 45.192.201.140:443
+  type: vless
+  server: 45.192.201.140
+  port: 443
+  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  servername: edt2.814600117.ccwu.cc
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: edt2.814600117.ccwu.cc
+- name: 373.1M | 🇸🇬 新加坡 | 45.32.122.219:443
+  type: vless
+  server: 45.32.122.219
+  port: 443
+  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  servername: edt2.814600117.ccwu.cc
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: edt2.814600117.ccwu.cc
+- name: 230.9M | 🇸🇬 新加坡 | 46.137.229.208:443
+  type: vless
+  server: 46.137.229.208
+  port: 443
+  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  servername: edt2.814600117.ccwu.cc
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: edt2.814600117.ccwu.cc
+- name: 236.5M | 🇸🇬 新加坡 | 45.77.33.228:443
+  type: vless
+  server: 45.77.33.228
+  port: 443
+  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  servername: edt2.814600117.ccwu.cc
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: edt2.814600117.ccwu.cc
+- name: 181.8M | 🇰🇷 韩国 | 168.107.8.118:443
+  type: vless
+  server: 168.107.8.118
+  port: 443
+  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  servername: edt2.814600117.ccwu.cc
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: edt2.814600117.ccwu.cc
+- name: 332.8M | 🇨🇦 加拿大 | 149.248.52.13:443
+  type: vless
+  server: 149.248.52.13
+  port: 443
+  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  servername: edt2.814600117.ccwu.cc
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: edt2.814600117.ccwu.cc
+- name: 262.2M | 🇨🇦 加拿大 | 172.93.167.45:443
+  type: vless
+  server: 172.93.167.45
+  port: 443
+  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  servername: edt2.814600117.ccwu.cc
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: edt2.814600117.ccwu.cc
+- name: 103.8M | 🇺🇸 美国 | 173.242.122.235:443
+  type: vless
+  server: 173.242.122.235
+  port: 443
+  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  servername: edt2.814600117.ccwu.cc
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: edt2.814600117.ccwu.cc
+- name: 81.1M | 🇺🇸 美国 | 45.91.139.181:443
+  type: vless
+  server: 45.91.139.181
+  port: 443
+  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  servername: edt2.814600117.ccwu.cc
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: edt2.814600117.ccwu.cc
+- name: 87.2M | 🇺🇸 美国 | 174.136.206.102:443
+  type: vless
+  server: 174.136.206.102
+  port: 443
+  uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  servername: edt2.814600117.ccwu.cc
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: edt2.814600117.ccwu.cc
+- name: 66.3M | 🇨🇦 加拿大 | 68.183.207.130:443
+  type: vless
+  server: 68.183.207.130
   port: 443
   uuid: b2f3f8a6-f942-4ec6-82b6-2fd5d9b594df
   udp: true
@@ -194,52 +239,61 @@ proxy-groups:
   proxies:
   - ⚡ 自动优选
   - DIRECT
-  - 108.2M | 🇯🇵 日本 | 34.104.212.226:443
-  - 133.9M | 🇰🇷 韩国 | 140.245.65.225:443
-  - 124.2M | 🇰🇷 韩国 | 168.107.8.118:443
-  - 211.2M | 🇯🇵 日本 | 91.200.243.137:443
-  - 210.4M | 🇯🇵 日本 | 185.200.64.148:443
-  - 57.5M | 🇹🇼 台湾 | 35.189.187.249:443
-  - 50.7M | 🇺🇸 美国 | 173.249.207.140:443
-  - 58.3M | 🇺🇸 美国 | 67.160.245.225:443
-  - 75.0M | 🇺🇸 美国 | 23.252.104.58:443
-  - 84.9M | 🇰🇷 韩国 | 141.164.34.193:443
-  - 32.6M | 🇨🇦 加拿大 | 45.133.16.41:443
-  - 127.2M | 🇨🇦 加拿大 | 172.93.167.45:443
+  - 317.1M | 🇹🇼 台湾 | 35.189.187.249:443
+  - 263.1M | 🇯🇵 日本 | 45.192.201.140:443
+  - 321.5M | 🇰🇷 韩国 | 47.80.22.182:443
+  - 230.9M | 🇸🇬 新加坡 | 46.137.229.208:443
+  - 230.7M | 🇯🇵 日本 | 45.95.212.146:443
+  - 255.6M | 🇯🇵 日本 | 91.200.243.137:443
+  - 181.8M | 🇰🇷 韩国 | 168.107.8.118:443
+  - 103.8M | 🇺🇸 美国 | 173.242.122.235:443
+  - 81.1M | 🇺🇸 美国 | 45.91.139.181:443
+  - 87.2M | 🇺🇸 美国 | 174.136.206.102:443
+  - 236.5M | 🇸🇬 新加坡 | 45.77.33.228:443
+  - 373.1M | 🇸🇬 新加坡 | 45.32.122.219:443
+  - 66.3M | 🇨🇦 加拿大 | 68.183.207.130:443
+  - 262.2M | 🇨🇦 加拿大 | 172.93.167.45:443
+  - 332.8M | 🇨🇦 加拿大 | 149.248.52.13:443
 - name: 🚀 高速度
   type: select
   proxies:
   - 🚀 极速优选
   - DIRECT
-  - 211.2M | 🇯🇵 日本 | 91.200.243.137:443
-  - 210.4M | 🇯🇵 日本 | 185.200.64.148:443
-  - 133.9M | 🇰🇷 韩国 | 140.245.65.225:443
-  - 127.2M | 🇨🇦 加拿大 | 172.93.167.45:443
-  - 124.2M | 🇰🇷 韩国 | 168.107.8.118:443
-  - 108.2M | 🇯🇵 日本 | 34.104.212.226:443
-  - 84.9M | 🇰🇷 韩国 | 141.164.34.193:443
-  - 75.0M | 🇺🇸 美国 | 23.252.104.58:443
-  - 58.3M | 🇺🇸 美国 | 67.160.245.225:443
-  - 57.5M | 🇹🇼 台湾 | 35.189.187.249:443
-  - 50.7M | 🇺🇸 美国 | 173.249.207.140:443
-  - 32.6M | 🇨🇦 加拿大 | 45.133.16.41:443
+  - 373.1M | 🇸🇬 新加坡 | 45.32.122.219:443
+  - 332.8M | 🇨🇦 加拿大 | 149.248.52.13:443
+  - 321.5M | 🇰🇷 韩国 | 47.80.22.182:443
+  - 317.1M | 🇹🇼 台湾 | 35.189.187.249:443
+  - 263.1M | 🇯🇵 日本 | 45.192.201.140:443
+  - 262.2M | 🇨🇦 加拿大 | 172.93.167.45:443
+  - 255.6M | 🇯🇵 日本 | 91.200.243.137:443
+  - 236.5M | 🇸🇬 新加坡 | 45.77.33.228:443
+  - 230.9M | 🇸🇬 新加坡 | 46.137.229.208:443
+  - 230.7M | 🇯🇵 日本 | 45.95.212.146:443
+  - 181.8M | 🇰🇷 韩国 | 168.107.8.118:443
+  - 103.8M | 🇺🇸 美国 | 173.242.122.235:443
+  - 87.2M | 🇺🇸 美国 | 174.136.206.102:443
+  - 81.1M | 🇺🇸 美国 | 45.91.139.181:443
+  - 66.3M | 🇨🇦 加拿大 | 68.183.207.130:443
 - name: 🤖 AI联通
   type: select
   proxies:
   - 🤖 智能优选
   - DIRECT
-  - 108.2M | 🇯🇵 日本 | 34.104.212.226:443
-  - 133.9M | 🇰🇷 韩国 | 140.245.65.225:443
-  - 124.2M | 🇰🇷 韩国 | 168.107.8.118:443
-  - 211.2M | 🇯🇵 日本 | 91.200.243.137:443
-  - 210.4M | 🇯🇵 日本 | 185.200.64.148:443
-  - 57.5M | 🇹🇼 台湾 | 35.189.187.249:443
-  - 50.7M | 🇺🇸 美国 | 173.249.207.140:443
-  - 58.3M | 🇺🇸 美国 | 67.160.245.225:443
-  - 75.0M | 🇺🇸 美国 | 23.252.104.58:443
-  - 84.9M | 🇰🇷 韩国 | 141.164.34.193:443
-  - 32.6M | 🇨🇦 加拿大 | 45.133.16.41:443
-  - 127.2M | 🇨🇦 加拿大 | 172.93.167.45:443
+  - 317.1M | 🇹🇼 台湾 | 35.189.187.249:443
+  - 263.1M | 🇯🇵 日本 | 45.192.201.140:443
+  - 321.5M | 🇰🇷 韩国 | 47.80.22.182:443
+  - 230.9M | 🇸🇬 新加坡 | 46.137.229.208:443
+  - 230.7M | 🇯🇵 日本 | 45.95.212.146:443
+  - 255.6M | 🇯🇵 日本 | 91.200.243.137:443
+  - 181.8M | 🇰🇷 韩国 | 168.107.8.118:443
+  - 103.8M | 🇺🇸 美国 | 173.242.122.235:443
+  - 81.1M | 🇺🇸 美国 | 45.91.139.181:443
+  - 87.2M | 🇺🇸 美国 | 174.136.206.102:443
+  - 236.5M | 🇸🇬 新加坡 | 45.77.33.228:443
+  - 373.1M | 🇸🇬 新加坡 | 45.32.122.219:443
+  - 66.3M | 🇨🇦 加拿大 | 68.183.207.130:443
+  - 262.2M | 🇨🇦 加拿大 | 172.93.167.45:443
+  - 332.8M | 🇨🇦 加拿大 | 149.248.52.13:443
 - name: ⚡ 自动优选
   type: url-test
   hidden: true
@@ -249,18 +303,21 @@ proxy-groups:
   timeout: 1800
   lazy: true
   proxies:
-  - 108.2M | 🇯🇵 日本 | 34.104.212.226:443
-  - 133.9M | 🇰🇷 韩国 | 140.245.65.225:443
-  - 124.2M | 🇰🇷 韩国 | 168.107.8.118:443
-  - 211.2M | 🇯🇵 日本 | 91.200.243.137:443
-  - 210.4M | 🇯🇵 日本 | 185.200.64.148:443
-  - 57.5M | 🇹🇼 台湾 | 35.189.187.249:443
-  - 50.7M | 🇺🇸 美国 | 173.249.207.140:443
-  - 58.3M | 🇺🇸 美国 | 67.160.245.225:443
-  - 75.0M | 🇺🇸 美国 | 23.252.104.58:443
-  - 84.9M | 🇰🇷 韩国 | 141.164.34.193:443
-  - 32.6M | 🇨🇦 加拿大 | 45.133.16.41:443
-  - 127.2M | 🇨🇦 加拿大 | 172.93.167.45:443
+  - 317.1M | 🇹🇼 台湾 | 35.189.187.249:443
+  - 263.1M | 🇯🇵 日本 | 45.192.201.140:443
+  - 321.5M | 🇰🇷 韩国 | 47.80.22.182:443
+  - 230.9M | 🇸🇬 新加坡 | 46.137.229.208:443
+  - 230.7M | 🇯🇵 日本 | 45.95.212.146:443
+  - 255.6M | 🇯🇵 日本 | 91.200.243.137:443
+  - 181.8M | 🇰🇷 韩国 | 168.107.8.118:443
+  - 103.8M | 🇺🇸 美国 | 173.242.122.235:443
+  - 81.1M | 🇺🇸 美国 | 45.91.139.181:443
+  - 87.2M | 🇺🇸 美国 | 174.136.206.102:443
+  - 236.5M | 🇸🇬 新加坡 | 45.77.33.228:443
+  - 373.1M | 🇸🇬 新加坡 | 45.32.122.219:443
+  - 66.3M | 🇨🇦 加拿大 | 68.183.207.130:443
+  - 262.2M | 🇨🇦 加拿大 | 172.93.167.45:443
+  - 332.8M | 🇨🇦 加拿大 | 149.248.52.13:443
 - name: 🚀 极速优选
   type: url-test
   hidden: true
@@ -270,18 +327,21 @@ proxy-groups:
   timeout: 1800
   lazy: true
   proxies:
-  - 210.4M | 🇯🇵 日本 | 185.200.64.148:443
-  - 211.2M | 🇯🇵 日本 | 91.200.243.137:443
-  - 133.9M | 🇰🇷 韩国 | 140.245.65.225:443
-  - 108.2M | 🇯🇵 日本 | 34.104.212.226:443
-  - 124.2M | 🇰🇷 韩国 | 168.107.8.118:443
-  - 84.9M | 🇰🇷 韩国 | 141.164.34.193:443
-  - 75.0M | 🇺🇸 美国 | 23.252.104.58:443
-  - 127.2M | 🇨🇦 加拿大 | 172.93.167.45:443
-  - 58.3M | 🇺🇸 美国 | 67.160.245.225:443
-  - 50.7M | 🇺🇸 美国 | 173.249.207.140:443
-  - 57.5M | 🇹🇼 台湾 | 35.189.187.249:443
-  - 32.6M | 🇨🇦 加拿大 | 45.133.16.41:443
+  - 321.5M | 🇰🇷 韩国 | 47.80.22.182:443
+  - 317.1M | 🇹🇼 台湾 | 35.189.187.249:443
+  - 255.6M | 🇯🇵 日本 | 91.200.243.137:443
+  - 230.7M | 🇯🇵 日本 | 45.95.212.146:443
+  - 263.1M | 🇯🇵 日本 | 45.192.201.140:443
+  - 373.1M | 🇸🇬 新加坡 | 45.32.122.219:443
+  - 230.9M | 🇸🇬 新加坡 | 46.137.229.208:443
+  - 236.5M | 🇸🇬 新加坡 | 45.77.33.228:443
+  - 181.8M | 🇰🇷 韩国 | 168.107.8.118:443
+  - 332.8M | 🇨🇦 加拿大 | 149.248.52.13:443
+  - 262.2M | 🇨🇦 加拿大 | 172.93.167.45:443
+  - 103.8M | 🇺🇸 美国 | 173.242.122.235:443
+  - 81.1M | 🇺🇸 美国 | 45.91.139.181:443
+  - 87.2M | 🇺🇸 美国 | 174.136.206.102:443
+  - 66.3M | 🇨🇦 加拿大 | 68.183.207.130:443
 - name: 🤖 智能优选
   type: fallback
   hidden: true
@@ -290,18 +350,21 @@ proxy-groups:
   timeout: 2000
   lazy: true
   proxies:
-  - 108.2M | 🇯🇵 日本 | 34.104.212.226:443
-  - 133.9M | 🇰🇷 韩国 | 140.245.65.225:443
-  - 124.2M | 🇰🇷 韩国 | 168.107.8.118:443
-  - 211.2M | 🇯🇵 日本 | 91.200.243.137:443
-  - 210.4M | 🇯🇵 日本 | 185.200.64.148:443
-  - 57.5M | 🇹🇼 台湾 | 35.189.187.249:443
-  - 50.7M | 🇺🇸 美国 | 173.249.207.140:443
-  - 58.3M | 🇺🇸 美国 | 67.160.245.225:443
-  - 75.0M | 🇺🇸 美国 | 23.252.104.58:443
-  - 84.9M | 🇰🇷 韩国 | 141.164.34.193:443
-  - 32.6M | 🇨🇦 加拿大 | 45.133.16.41:443
-  - 127.2M | 🇨🇦 加拿大 | 172.93.167.45:443
+  - 317.1M | 🇹🇼 台湾 | 35.189.187.249:443
+  - 263.1M | 🇯🇵 日本 | 45.192.201.140:443
+  - 321.5M | 🇰🇷 韩国 | 47.80.22.182:443
+  - 230.9M | 🇸🇬 新加坡 | 46.137.229.208:443
+  - 230.7M | 🇯🇵 日本 | 45.95.212.146:443
+  - 255.6M | 🇯🇵 日本 | 91.200.243.137:443
+  - 181.8M | 🇰🇷 韩国 | 168.107.8.118:443
+  - 103.8M | 🇺🇸 美国 | 173.242.122.235:443
+  - 81.1M | 🇺🇸 美国 | 45.91.139.181:443
+  - 87.2M | 🇺🇸 美国 | 174.136.206.102:443
+  - 236.5M | 🇸🇬 新加坡 | 45.77.33.228:443
+  - 373.1M | 🇸🇬 新加坡 | 45.32.122.219:443
+  - 66.3M | 🇨🇦 加拿大 | 68.183.207.130:443
+  - 262.2M | 🇨🇦 加拿大 | 172.93.167.45:443
+  - 332.8M | 🇨🇦 加拿大 | 149.248.52.13:443
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
